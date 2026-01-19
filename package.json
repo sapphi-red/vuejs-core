@@ -1,6 +1,6 @@
 {
   "private": true,
-  "version": "3.6.0-beta.1",
+  "version": "3.6.0-beta.3",
   "packageManager": "pnpm@10.20.0",
   "type": "module",
   "scripts": {
@@ -96,8 +96,8 @@
     "oxc-parser": "^0.105.0",
     "oxc-transform": "^0.105.0",
     "oxc-minify": "^0.105.0",
-    "oxfmt": "^0.20.0",
-    "oxlint": "^1.24.0",
+    "oxfmt": "^0.23.0",
+    "oxlint": "^1.38.0",
     "picocolors": "^1.1.1",
     "pretty-bytes": "^7.1.0",
     "pug": "^3.0.3",
