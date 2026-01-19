@@ -651,6 +651,7 @@ export {
   isValidHtmlOrSvgAttribute,
   getAttributeMismatch,
   isHydrating,
+  setIsHydratingEnabled,
 } from './hydration'
 /**
  * @internal

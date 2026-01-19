@@ -102,7 +102,7 @@ async function generateBundle(preset) {
     preset.imports === '*'
       ? `* as ${preset.name}`
       : `{ ${preset.imports.join(', ')} }`
-  const content = `export ${exportSpecifiers} from '${vuePath}'`
+  const content = `export ${exportSpecifiers} from ${JSON.stringify(vuePath)}`
 
   const result = await rolldown({
     input: id,
